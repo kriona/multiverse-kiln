@@ -27,7 +27,7 @@
 		"intl-messageformat": "^12.1.5"
 	},
 	"devDependencies": {
-		"@types/node": "^24.19.2",
+		"@types/node": "^24.19.4",
 		"tsx": "^4.23.15"
 	}
 }
